@@ -116,7 +116,7 @@ def main():
     ax.axvspan(w0 * wp, (w1 if a.tmax is not None else t[-1]) * wp, color="0.92", zorder=0)
     ax.semilogy(t * wp, np.abs(Q["Ek"][:, 7]), color=sf.BEAM1, label="simulation")
     ax.semilogy(tp * wp, np.abs(Q["Ek"][t0, 7]) * np.exp(ee.gamma(Q["k"][7]) * (tp - t[t0])), "--",
-                color=sf.THEORY, label="theory  $e^{\\gamma t}$  (no fitting)")
+                color=sf.THEORY, label="theory  $e^{\\gamma t}$")
     if a.tmax is not None:
         ax.axvline(t[-1] * wp, color="k", ls="--", lw=1.2)
         ax.text(t[-1] * wp - 0.3, 3e-5, "growth stops\n(saturation)", ha="right", va="bottom",
