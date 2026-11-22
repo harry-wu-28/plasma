@@ -20,8 +20,7 @@
 \newcommand{\wpe}{\omega_{p}}   % plasma frequency of all the electrons
 \newcommand{\vz}{v_0}           % beam speed
 
-\title{\vspace{-1.5em}Watching the Electron Two-Stream Instability Grow\\
-       in a Particle-in-Cell Simulation}
+\title{\vspace{-1.5em}PIC Simulation of the Two-Stream Instability}
 \author{Harry Wu}
 \date{\today}
 
@@ -32,11 +31,13 @@
 \noindent
 Two electron beams moving through each other are unstable: a small ripple in the density grows
 exponentially into a big electric wave. Chen's cold-fluid theory says how fast each wavelength
-grows and that the growing wave does not move. We ran this setup in the particle-in-cell (PIC)
-code \textsc{Entity} and looked at what happens. The wave grows exponentially at close to the
-predicted rate, it stays in place, and the measured growth rates follow the theory curve (on
-average $0.96\pm0.04$ of the prediction). The point is to see the theory in action, not to make a
-precision measurement.
+grows and that the growing wave does not move. I ran this setup in the particle-in-cell (PIC)
+code \textsc{Entity} and looked at what happens. A first run with randomly placed particles shows
+the instability, but its growth rates scatter widely ($0.99\pm0.16$ of the prediction on
+average). A revised run with evenly spaced particles (a ``quiet start'') and more particles per
+cell is much cleaner: the wave grows exponentially at close to the predicted rate, it stays in
+place, and the measured growth rates follow the theory curve (on average $0.96\pm0.04$ of the
+prediction).
 \end{abstract}
 
 % ===========================================================================
@@ -46,10 +47,12 @@ Take two streams of electrons going opposite directions, with a fixed positive b
 the plasma is neutral. If there is a small bump in the density, it makes an electric field. The
 field speeds up some electrons and slows down others, so they bunch up more, which makes the
 field stronger, and so on. The bump grows exponentially until the wave gets strong enough to trap
-electrons~\citep{BohmGross1949,Chen2016}. This is the two-stream instability.
+electrons~\citep{BohmGross1949b,Chen2016}. This is the two-stream instability.
 
-We solved this on paper in class. In this project we used a simulation to actually watch it
-happen and check that it looks the way the theory says.
+I solved this on paper in class. In this project I used a simulation to actually watch it
+happen and check that it looks the way the theory says. I first ran it with randomly placed
+particles (Sec.~\ref{sec:random}), then revised how the particles start (Sec.~\ref{sec:quiet})
+and ran it again (Sec.~\ref{sec:results}).
 
 % ===========================================================================
 \section{Theory}
@@ -83,36 +86,31 @@ so the other two must be complex.
 \end{figure}
 
 % ===========================================================================
-\section{How the simulation works}
+\section{PIC process}
 
-A PIC code can't follow every electron, so it uses ``macroparticles'' that each stand for many
-electrons (same charge-to-mass ratio, so they move the same way). The electric field is only
+PIC code uses macroparticles that stand for many electrons. The electric field is only
 stored on a grid. Every time step the code (1) deposits the particles' current on the grid,
 (2) updates the field, (3) interpolates the field back to each particle, and (4) pushes the
 particles with Newton's law~\citep{BirdsallLangdon1991}. \textsc{Entity}~\citep{Entity} uses the
 Boris pusher~\citep{Boris1970}, cloud-in-cell particle shapes, and a charge-conserving zigzag
-current deposit~\citep{Umeda2003}. Nothing about the instability is put in by hand.
+current deposit~\citep{Umeda2003}.
 
 % ===========================================================================
 \section{Setup}
 
 The run is 1D and periodic. The beams move at $\pm0.1c$ (so $\vz\approx0.0995c$) and have a small
 thermal spread, $v_{th}=0.01c$. The positive background is made of particles that never move.
+No wave is added at the start; the instability grows out of the particle noise.
 Table~\ref{tab:params} lists the main numbers.
 
-We used two runs that are the same except for how the particles start. In the \emph{random
-start} the particles are placed randomly, which makes a lot of noise. In the \emph{quiet start}
-they are evenly spaced, with each positive particle on top of an electron, so the starting charge
-is basically zero (velocities are still random). The quiet run also has four times as many
-particles. Together this makes the starting noise about 48 times smaller (28 times from the even
-spacing and 1.8 times from the extra particles), so the wave gets about 4 more $e$-folds of clean
-growth. All the figures below come from the quiet start; the random start is only used for
-comparison.
+To get the growth of each wave I Fourier transform $E_x(x)$ and follow the amplitude $|E_k|$
+of each mode the box allows, $k=2\pi m/L$ with $m=1,2,3,\dots$ For each wave I fit straight
+lines to $\ln|E_k|$ over short windows across the growth phase and take the median; the error
+bar is the spread between windows.
 
 \begin{table}[t]
   \centering
-  \caption{Simulation parameters (code units, $c=1$). Particle counts are random start/quiet
-  start.}
+  \caption{Simulation parameters (code units, $c=1$).}
   \label{tab:params}
   \small
   \begin{tabular}{@{}ll@{}}
@@ -123,16 +121,60 @@ comparison.
     Box length            & 100 ($\approx7\,c/\wpe$) \\
     Grid cells            & 12288 \\
     Cells per Debye length & $\approx17$ \\
-    Particles per cell (each beam) & 4 / 16 \\
+    Particles per cell (each beam) & 4 (random), 16 (quiet) \\
     Time step             & $\wpe\Delta t\approx3\times10^{-4}$ \\
+    Run length            & $70/\wpe$ \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 % ===========================================================================
-\section{Results}
+\section{Initial results: random start}
+\label{sec:random}
 
-\paragraph{What the electrons do.}
+In the first run the particles are placed at random positions, which is what the standard
+\textsc{Entity} setup does, with 4 particles per cell per beam.
+
+Figure~\ref{fig:rgrowth} shows the fastest wave. After an initial noisy stretch it grows roughly
+along the theory slope and then saturates at $t\approx12.6/\wpe$. The clean part is short and
+uneven. Random positions make the starting density noisy, so the wave only has about 3--4 $e$-folds between the noise level and saturation.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{figures/ee_random_growth_fastest_mode.png}
+  \caption{Random start: amplitude of the fastest wave on a log scale. Dashed: theory
+  $e^{\gamma t}$, not fitted. Shaded: the part used for fitting.}
+  \label{fig:rgrowth}
+\end{figure}
+
+The growth rates (Fig.~\ref{fig:rgammak}) are scattered around the theory curve with large error
+bars. For the six well-resolved waves ($m=4$--$9$) the average of simulation over theory is
+$0.99\pm0.16$, and single waves are off by about 25--50\%. The fastest wave comes out at
+$0.36\pm0.12\,\wpe$ compared with $0.354\,\wpe$.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{figures/ee_random_growth_rate_vs_k.png}
+  \caption{Random start: measured growth rate of each wave vs.\ Chen's theory. Error bars are
+  the spread over fit windows.}
+  \label{fig:rgammak}
+\end{figure}
+
+% ===========================================================================
+\section{Revised process: quiet start}
+\label{sec:quiet}
+
+I changed how the particles start. In a copy of the setup code the particles in each cell are
+evenly spaced instead of random, with each positive particle on top of an electron, so the
+starting charge is basically zero. The velocities are still random. The revised run also has four times as many particles (16 per
+cell per beam). It took about an hour and a half on 32 CPU cores of one node of Dartmouth's
+Discovery computing cluster.
+
+% ===========================================================================
+\section{Results with the quiet start}
+\label{sec:results}
+
+\paragraph{Electron Behavior.}
 Figure~\ref{fig:phase} shows the electrons in phase space (position vs.\ velocity). They start
 as two flat beams. During growth the beams get wavy, and a few $1/\wpe$ after saturation they
 have rolled up into vortices, which are electrons trapped in the wave.
@@ -146,16 +188,15 @@ have rolled up into vortices, which are electrons trapped in the wave.
 \end{figure}
 
 \paragraph{Exponential growth.}
-To get the growth of each wave we Fourier transform $E_x(x)$ and follow each mode's amplitude
-over time. Figure~\ref{fig:growth} shows the fastest one. The dashed line is the theory slope,
-not fitted, just started at the same point. The simulation follows it for about 4.2 $e$-folds
-(a factor of about 70) and then saturates at $t\approx27/\wpe$.
+Figure~\ref{fig:growth} shows the fastest wave with the quiet start. The dashed line is the theoretical
+growth rate. The simulation follows it for about 4.2 $e$-folds (a factor of about 70) and then
+saturates at $t\approx27/\wpe$.
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=\columnwidth]{figures/ee_growth_fastest_mode.png}
   \caption{Amplitude of the fastest-growing wave (quiet start) on a log scale. Dashed: theory
-  $e^{\gamma t}$, not fitted. Shaded: the part used for fitting.}
+  $e^{\gamma t}$.}
   \label{fig:growth}
 \end{figure}
 
@@ -173,16 +214,13 @@ at most $0.024\,\wpe$, basically zero.
 \end{figure}
 
 \paragraph{Growth rate vs.\ wavenumber.}
-For each wave we fit straight lines to $\ln|E_k|$ over short windows across the growth phase and
-take the median; the error bar is the spread between windows. Figure~\ref{fig:gammak} shows the
-results on top of Eq.~\eqref{eq:gamma}. The fastest wave grows at $0.339\pm0.014\,\wpe$
-compared with $0.354\,\wpe$ from theory. Seven waves land on the curve, and for the six in the
-middle ($m=4$--$9$) the average of simulation over theory is $0.96\pm0.04$. The longest waves
-($m=1$--$3$) and the one near the cutoff ($m=11$) grow too slowly to get above the noise, so we
-can't measure them well. The simulation comes out about 4\% low; this is probably because our
-beams are a little warm, which slows the growth a bit, but we didn't check that separately. For
-comparison, the random start gave the same average but much more scatter
-($0.99\pm0.16$), because the wave only had about 3 $e$-folds to grow.
+Figure~\ref{fig:gammak} shows the results on top of Eq.~\eqref{eq:gamma}, with the same fitting
+method as Fig.~\ref{fig:rgammak}. The fastest wave grows at $0.339\pm0.014\,\wpe$ compared with
+$0.354\,\wpe$ from theory. Seven waves land on the curve, and for the six in the middle
+($m=4$--$9$) the average of simulation over theory is $0.96\pm0.04$; the typical error bar is 9\%
+of the theory value, compared with 39\% for the random start. The longest waves ($m=1$--$3$) and
+the one near the cutoff ($m=11$) grow too slowly to get above the noise, so I can't measure them
+well.
 
 \begin{figure}[t]
   \centering
@@ -196,12 +234,21 @@ comparison, the random start gave the same average but much more scatter
 \section{Conclusion}
 
 The simulation shows what the theory predicts: a wave grows exponentially out of noise, it
-doesn't move, and the growth rates follow Chen's curve. It is not perfect. The slowest waves are
-hard to measure and the rates are about 4\% low, but the physics is clearly there. We also
-learned that how the particles start matters a lot in PIC: evenly spacing them made the results
-much cleaner.
+doesn't move, and the growth rates follow theory. With random particle positions the
+instability is visible but the growth rates scatter widely; spacing the particles evenly and
+using more of them cut the starting noise and made the curve clear.
 
-{\small\setlength{\bibsep}{1pt}
+% ===========================================================================
+\section*{Use of AI tools}
+
+% Course policy: acknowledge AI use; verify calculations, claims and references; the author is
+% responsible for the work and must be able to explain it without AI. Keep the last sentence
+% below true: only submit after checking the numbers, derivations and references yourself.
+This project used Claude (Anthropic)~\citep{Claude} as an assistant with the code, the
+figures, explanations, and the writing. The author checked the calculations, numerical results,
+and references, and is responsible for the content.
+
+{\footnotesize\setlength{\bibsep}{0pt}
 \bibliographystyle{unsrtnat}
 \bibliography{refs}}
 

@@ -1,8 +1,8 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=pdflatex 2026.4.22)  17 NOV 2026 01:46
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=pdflatex 2026.4.22)  21 NOV 2026 21:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**twostream_electron_electron.tex
+**twostream_electron_electron
 (./twostream_electron_electron.tex
 LaTeX2e <2017-04-15>
 Babel <3.17> and hyphenation patterns for 3 language(s) loaded.
@@ -697,21 +697,21 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 (./twostream_electron_electron.aux)
 \openout1 = `twostream_electron_electron.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Try loading font information for T1+lmr on input line 28.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Try loading font information for T1+lmr on input line 27.
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
@@ -750,7 +750,7 @@ File: t1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 28.
+LaTeX Info: Redefining \microtypecontext on input line 27.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -798,7 +798,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \AtBeginShipoutBox=\box29
-Package hyperref Info: Link coloring ON on input line 28.
+Package hyperref Info: Link coloring ON on input line 27.
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2016/05/21 v2.44 Cross-referencing by name of section
@@ -808,43 +808,43 @@ Package: gettitlestring 2016/05/16 v1.5 Cleanup title references (HO)
 )
 \c@section@level=\count126
 )
-LaTeX Info: Redefining \ref on input line 28.
-LaTeX Info: Redefining \pageref on input line 28.
-LaTeX Info: Redefining \nameref on input line 28.
+LaTeX Info: Redefining \ref on input line 27.
+LaTeX Info: Redefining \pageref on input line 27.
+LaTeX Info: Redefining \nameref on input line 27.
 
 (./twostream_electron_electron.out) (./twostream_electron_electron.out)
 \@outlinefile=\write3
 \openout3 = `twostream_electron_electron.out'.
 
-LaTeX Font Info:    Try loading font information for OT1+lmr on input line 30.
+LaTeX Font Info:    Try loading font information for OT1+lmr on input line 29.
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
-LaTeX Font Info:    Try loading font information for OML+lmm on input line 30.
+LaTeX Font Info:    Try loading font information for OML+lmm on input line 29.
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
-LaTeX Font Info:    Try loading font information for OMS+lmsy on input line 30.
+LaTeX Font Info:    Try loading font information for OMS+lmsy on input line 29.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
-LaTeX Font Info:    Try loading font information for OMX+lmex on input line 30.
+LaTeX Font Info:    Try loading font information for OMX+lmex on input line 29.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 30.
+(Font)              <12> on input line 29.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 30.
+(Font)              <8> on input line 29.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 30.
-LaTeX Font Info:    Try loading font information for U+msa on input line 30.
+(Font)              <6> on input line 29.
+LaTeX Font Info:    Try loading font information for U+msa on input line 29.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -852,7 +852,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Try loading font information for U+msb on input line 30.
+LaTeX Font Info:    Try loading font information for U+msb on input line 29.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -864,56 +864,71 @@ Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/lmr/m/sc/10'.
 (microtype)             Ignoring protrusion settings for this character.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 38.
+(Font)              <10> on input line 36.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 38.
+(Font)              <7> on input line 36.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 38.
-<figures/ee_dispersion_stable_unstable.png, id=32, 722.7pt x 404.712pt>
+(Font)              <5> on input line 36.
+<figures/ee_dispersion_stable_unstable.png, id=43, 722.7pt x 404.712pt>
 File: figures/ee_dispersion_stable_unstable.png Graphic file (type png)
 <use figures/ee_dispersion_stable_unstable.png>
 Package pdftex.def Info: figures/ee_dispersion_stable_unstable.png  used on inp
-ut line 78. on input line 78.
+ut line 81. on input line 81.
 Package pdftex.def Info: Requested size: 243.91125pt x 136.5875pt on input line
- 78.
+ 81.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 81.
+(Font)              <9> on input line 84.
  [1{/usr/share/texlive/texmf-dist/fonts/map/pdftex/updmap/pdftex.map}
 
 
  <./figures/ee_dispersion_stable_unstable.png>]
-<figures/ee_phase_space.png, id=74, 722.7pt x 404.712pt>
+<figures/ee_random_growth_fastest_mode.png, id=84, 722.7pt x 404.712pt>
+File: figures/ee_random_growth_fastest_mode.png Graphic file (type png)
+<use figures/ee_random_growth_fastest_mode.png>
+Package pdftex.def Info: figures/ee_random_growth_fastest_mode.png  used on inp
+ut line 144. on input line 144.
+Package pdftex.def Info: Requested size: 219.51863pt x 122.9275pt on input line
+ 144.
+<figures/ee_random_growth_rate_vs_k.png, id=86, 722.7pt x 404.712pt>
+File: figures/ee_random_growth_rate_vs_k.png Graphic file (type png)
+<use figures/ee_random_growth_rate_vs_k.png>
+Package pdftex.def Info: figures/ee_random_growth_rate_vs_k.png  used on input 
+line 157. on input line 157.
+Package pdftex.def Info: Requested size: 219.51863pt x 122.9275pt on input line
+ 157.
+<figures/ee_phase_space.png, id=88, 722.7pt x 404.712pt>
 File: figures/ee_phase_space.png Graphic file (type png)
 <use figures/ee_phase_space.png>
-Package pdftex.def Info: figures/ee_phase_space.png  used on input line 142. on
- input line 142.
+Package pdftex.def Info: figures/ee_phase_space.png  used on input line 184. on
+ input line 184.
 Package pdftex.def Info: Requested size: 243.91125pt x 136.5875pt on input line
- 142.
-<figures/ee_growth_fastest_mode.png, id=76, 722.7pt x 404.712pt>
+ 184.
+<figures/ee_growth_fastest_mode.png, id=90, 722.7pt x 404.712pt>
 File: figures/ee_growth_fastest_mode.png Graphic file (type png)
 <use figures/ee_growth_fastest_mode.png>
 Package pdftex.def Info: figures/ee_growth_fastest_mode.png  used on input line
- 156. on input line 156.
+ 197. on input line 197.
 Package pdftex.def Info: Requested size: 243.91125pt x 136.5875pt on input line
- 156.
-<figures/ee_spacetime_Ex.png, id=78, 722.7pt x 404.712pt>
+ 197.
+<figures/ee_spacetime_Ex.png, id=92, 722.7pt x 404.712pt>
 File: figures/ee_spacetime_Ex.png Graphic file (type png)
 <use figures/ee_spacetime_Ex.png>
-Package pdftex.def Info: figures/ee_spacetime_Ex.png  used on input line 169. o
-n input line 169.
+Package pdftex.def Info: figures/ee_spacetime_Ex.png  used on input line 210. o
+n input line 210.
 Package pdftex.def Info: Requested size: 243.91125pt x 136.5875pt on input line
- 169.
-<figures/ee_growth_rate_vs_k.png, id=81, 722.7pt x 404.712pt>
+ 210.
+ [2 <./figures/ee_random_growth_fastest_mode.png> <./figures/ee_random_growth_r
+ate_vs_k.png> <./figures/ee_phase_space.png>]
+<figures/ee_growth_rate_vs_k.png, id=119, 722.7pt x 404.712pt>
 File: figures/ee_growth_rate_vs_k.png Graphic file (type png)
 <use figures/ee_growth_rate_vs_k.png>
-Package pdftex.def Info: figures/ee_growth_rate_vs_k.png  used on input line 18
-9. on input line 189.
+Package pdftex.def Info: figures/ee_growth_rate_vs_k.png  used on input line 22
+7. on input line 227.
 Package pdftex.def Info: Requested size: 243.91125pt x 136.5875pt on input line
- 189.
- [2 <./figures/ee_phase_space.png> <./figures/ee_growth_fastest_mode.png> <./fi
-gures/ee_spacetime_Ex.png>]
+ 227.
+
 (./twostream_electron_electron.bbl
-LaTeX Font Info:    Try loading font information for T1+lmtt on input line 30.
+LaTeX Font Info:    Try loading font information for T1+lmtt on input line 31.
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2009/10/30 v1.6 Font defs for Latin Modern
@@ -923,27 +938,26 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 )
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 208.
- [3
-
- <./figures/ee_growth_rate_vs_k.png>]
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 208.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 255.
+ [3 <./figures/ee_growth_fastest_mode.png> <./figures/ee_spacetime_Ex.png> <./f
+igures/ee_growth_rate_vs_k.png>]
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 255.
  (./twostream_electron_electron.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 208.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 208.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 255.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 255.
 Package rerunfilecheck Info: File `twostream_electron_electron.out' has not cha
 nged.
-(rerunfilecheck)             Checksum: A6E64EE28B47BBBF92B73D9DDC8DE399;274.
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 208.
+(rerunfilecheck)             Checksum: 93778CA142717CD085B5DC710F7645C3;409.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 255.
  ) 
 Here is how much of TeX's memory you used:
- 10619 strings out of 494917
- 159435 string characters out of 6180699
- 285927 words of memory out of 5000000
- 13613 multiletter control sequences out of 15000+600000
- 73871 words of font info for 123 fonts, out of 8000000 for 9000
+ 10645 strings out of 494917
+ 160048 string characters out of 6180699
+ 287281 words of memory out of 5000000
+ 13631 multiletter control sequences out of 15000+600000
+ 72279 words of font info for 123 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 39i,10n,63p,478b,414s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 39i,10n,63p,474b,414s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texlive/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/share/texli
 ve/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texlive/texmf-dist/fonts
 /enc/dvips/lm/lm-mathsy.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/lm/l
@@ -959,16 +973,16 @@ blic/lm/lmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr10.pf
 b></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/share/te
 xlive/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/share/texlive/texmf-dist
 /fonts/type1/public/lm/lmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
-ic/lm/lmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr9.pfb></
-usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/share/texlive/texmf-dist/fo
-nts/type1/public/lm/lmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
-c/lm/lmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmsy9.pfb><
-/usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
-Output written on twostream_electron_electron.pdf (3 pages, 1198659 bytes).
+ic/lm/lmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr8.pfb></
+usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/lm/lmri8.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/lm/lmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+lm/lmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></u
+sr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt8.pfb>
+Output written on twostream_electron_electron.pdf (3 pages, 1419448 bytes).
 PDF statistics:
- 194 PDF objects out of 1000 (max. 8388607)
- 155 compressed objects within 2 object streams
- 30 named destinations out of 1000 (max. 500000)
- 25162 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 219 PDF objects out of 1000 (max. 8388607)
+ 176 compressed objects within 2 object streams
+ 36 named destinations out of 1000 (max. 500000)
+ 25188 words of extra memory for PDF output out of 29859 (max. 10000000)
 
